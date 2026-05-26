@@ -1,0 +1,182 @@
+USER MANUAL
+
+Overview
+
+- The website allows users to view information about Quillotes Law.
+- Users can view legal services.
+- Users can create an account and log in.
+- Logged-in users can book an appointment.
+- Users can view their appointment records.
+- Users can request to reschedule or cancel an appointment.
+- Users can move appointment records to Trash and restore them.
+
+How to Create an Account
+
+- Open the website.
+- Click Log In.
+- Click the Sign Up option.
+- Enter your username.
+- Enter your email address.
+- Enter your password.
+- Make sure the username is available.
+- Click the sign up button.
+- After signing up, return to the login form.
+
+How to Log In
+
+- Click Log In.
+- Enter your registered email address.
+- Enter your password.
+- Click the login button.
+- After logging in, the appointment and profile options will appear.
+
+How to View Website Pages
+
+- Click Home to view the main website page.
+- Click Services to view the available legal services.
+- Click About to view information about the office or attorney.
+
+How to Book an Appointment
+
+- Log in to your account first.
+- Click Book Now.
+- Fill in your personal information.
+- Select the legal service needed.
+- Select a Preferred Appointment Date.
+- The system will automatically create 3 consecutive preferred dates.
+- Example: if you select May 7, the date range will be May 7 to May 9.
+- Select your preferred appointment time.
+- Choose an office location.
+- Select the type of identification.
+- Upload your proof of identity.
+- Check the confirmation box.
+- Submit the appointment form.
+
+How to View Your Appointments
+
+- Log in to your account.
+- Click the Appointments icon.
+- Your appointment records will appear.
+- Use the month and year filters if you want to search by date.
+- Click an appointment to view its details.
+
+How to Request a Reschedule
+
+- Open your appointment details.
+- Click the reschedule option.
+- Select a new preferred date.
+- The system will create a new 3-day date range.
+- Select the new preferred time and location.
+- Submit the reschedule request.
+- The request will be shown for admin review.
+
+How to Request a Cancellation
+
+- Open your appointment details.
+- Click the cancel option.
+- Confirm the cancellation request.
+- The request will be shown for admin review.
+
+How to Use Trash
+
+- Open the Appointments panel.
+- Click the menu option on an appointment.
+- Choose Delete to move it to Trash.
+- Click Trash to view deleted appointments.
+- Choose Undo to restore an appointment from Trash.
+
+How to Log Out
+
+- Click the Profile option.
+- Click Log out.
+
+
+ADMIN MANUAL
+
+Overview
+
+- The admin dashboard allows the admin to review appointment requests.
+- The admin can search and filter appointments.
+- The admin can view appointment details.
+- The admin can approve or cancel appointments.
+- The admin can choose the final appointment date from the user's 3 preferred dates.
+- The admin can move appointments to Trash and restore them.
+- The admin can add, edit, and delete services in the admin services section.
+
+How to Log In as Admin
+
+- Open the website.
+- Click Log In.
+- Enter the admin email address.
+- Enter the admin password.
+- Click the login button.
+- The admin dashboard will open.
+
+How to View Appointment Requests
+
+- Log in as admin.
+- The Admin Dashboard will show appointment requests.
+- Each appointment shows the client name, purpose, submitted date, and status.
+- Click an appointment to view full details.
+
+How to Search Appointments
+
+- Use the search box on the dashboard.
+- Type a client name, email, contact number, purpose, status, or reference number.
+- Matching appointments will appear.
+
+How to Filter by Status
+
+- Use the status filter dropdown.
+- Choose Pending, Approved, Cancelled, or Completed.
+- The dashboard will show appointments with the selected status.
+
+How to View Appointment Details
+
+- Click an appointment row.
+- The appointment details window will open.
+- Review the client's name, email, contact number, preferred date, time, office, purpose, and submitted date.
+
+How to Choose the Final Appointment Date
+
+- Open an appointment request.
+- In the Appointment Date section, use the date dropdown.
+- The dropdown shows the user's 3 preferred consecutive dates.
+- Choose one final appointment date.
+- Click Confirm to approve the appointment.
+
+How to Cancel an Appointment
+
+- Open an appointment request.
+- Click Cancel.
+- Confirm the decision.
+- The appointment status will become Cancelled.
+
+How to Move an Appointment to Trash
+
+- On the appointment list, click the menu option beside an appointment.
+- Choose Delete.
+- The appointment will move to Trash.
+
+How to Restore an Appointment from Trash
+
+- Click Trash.
+- Find the appointment.
+- Click the menu option.
+- Choose Undo.
+- The appointment will return to the appointment list.
+
+How to Manage Services
+
+- Click the Services tab in the admin dashboard.
+- Click Add Services to create a new service.
+- Enter the service title.
+- Enter the service description.
+- Click Save Service.
+- To change a service, click Edit.
+- To remove a service, click Delete.
+
+How to Log Out as Admin
+
+- Click Log out in the admin dashboard.
+- The system will return to the main website.
